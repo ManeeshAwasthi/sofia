@@ -1,0 +1,35 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+credentials*.json
+client_secret*.json
+token*.json
+secrets/
+
+# Client material and generated media
+brand/private/
+data/
+media/
+output/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.db
+*.sqlite*
+
+# Local tooling
+.claude/settings.local.json
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+
+# Brand workspaces (kits, drafts, media) stay on the owner's machine
+workspaces/

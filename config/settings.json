@@ -1,0 +1,18 @@
+{
+  "min_seconds": 6,
+  "max_seconds": 45,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "flow_models": {
+    "veo-3.1-lite": {"label": "Veo 3.1 Lite (720p)", "seconds": [4, 6, 8], "credits_per_clip": 10},
+    "omni-flash-1.2": {"label": "Omni Flash 1.2 (720p)", "seconds": [4, 6, 8, 10], "credits_per_second": 3}
+  },
+  "flow_rates_checked": "2026-12-08",
+  "graph_api_version": "v27.0",
+  "tts_model": "gemini-3.8-flash-tts",
+  "autopilot_unlock_approvals": 10,
+  "autopilot_grace_minutes": 60,
+  "missed_post_hours": 6,
+  "dashboard_port": 8765
+}

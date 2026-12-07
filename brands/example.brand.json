@@ -1,0 +1,25 @@
+{
+  "name": "Your Brand",
+  "website": "https://example.com",
+  "handle": "@yourpage",
+  "what_it_is": "One sentence on what you sell.",
+  "market": ["Where your customers are"],
+  "language": "English",
+  "audience": ["Who the reels are for"],
+  "tone": "How the brand sounds.",
+  "colors": {"background": "#111418", "background2": "#2A1F3D", "text": "#FFFFFF", "accent": "#FFD23F"},
+  "font": "Arial",
+  "voice_name": "Kore",
+  "approved_claims": [{"id": "example", "text": "A fact you can prove"}],
+  "banned_phrases": ["guarantee", "guaranteed", "cheapest", "number one", "#1", "100%", "risk free"],
+  "rules": [
+    "Never present AI-generated media as real customers or real work.",
+    "No real people without written permission.",
+    "No politics, tragedies, adult content or competitor attacks.",
+    "Do not imitate a real person's face or voice."
+  ],
+  "platforms": ["instagram"],
+  "workflow": {"goal": "", "call_to_action": "", "video_source": "motion", "voice": "none", "existing_tools": ""},
+  "posting_times": ["13:00", "19:30"],
+  "watch": {"instagram": [], "youtube": []}
+}
