@@ -35,7 +35,7 @@ Take a non-technical business owner from nothing to their first approved reel.
   each install. Follow `AGENTS.md` once the folder is open.
 - **You can only chat (ChatGPT):** you cannot see their computer. Give one command or click at a time and
   ask what appeared. Your aim is to get them into Codex (step 1), which can then do most of the work.
-- **You cannot open the GitHub link:** it is a private project. Ask them to paste or upload this file.
+- **You cannot open the GitHub link:** ask them to paste or upload this file.
 
 ## What they need
 
@@ -43,7 +43,6 @@ Take a non-technical business owner from nothing to their first approved reel.
 |---|---|
 | A Windows or Mac computer | Everything runs on it |
 | ChatGPT account with Codex | The writer |
-| GitHub account that has accepted the project invitation | To download Sofia |
 | Instagram Business or Creator account, linked to a Facebook Page | To post |
 | Google Flow credits | Only if they want filmed-looking footage |
 | Gemini API key | Only for AI voice; billed separately from a Google AI subscription |
@@ -55,21 +54,12 @@ Tell them this list at the start.
 Have them install the Codex app from OpenAI's official instructions and sign in with their ChatGPT
 account. Check OpenAI's current documentation for the download; do not send them to other sites.
 
-## Step 2. Accept the GitHub invitation
-
-The person who shared Sofia invites their GitHub username. They accept it from the email or from
-github.com/notifications. Without this the download fails with "not found".
-
-## Step 3. Install the helpers
+## Step 2. Install the helpers
 
 Windows, in PowerShell, one line at a time:
 
 ```powershell
 winget install --id Git.Git
-```
-
-```powershell
-winget install --id GitHub.cli
 ```
 
 ```powershell
@@ -80,29 +70,25 @@ winget install --id Python.Python.3.13
 winget install --id Gyan.FFmpeg
 ```
 
-Mac: install Homebrew from brew.sh, then `brew install git gh python ffmpeg`.
+Mac: install Homebrew from brew.sh, then `brew install git python ffmpeg`.
 
 Then **close and reopen** PowerShell (or Terminal) and Codex, so they notice the new programs.
 
-## Step 4. Download Sofia
+## Step 3. Download Sofia
 
-```powershell
-gh auth login
-```
-
-Choose GitHub.com, HTTPS, and sign in with the browser. Then:
+No GitHub account or sign-in is needed.
 
 ```powershell
 cd $HOME\Documents
 ```
 
 ```powershell
-gh repo clone ManeeshAwasthi/sofia
+git clone https://github.com/ManeeshAwasthi/sofia.git
 ```
 
 (Mac: `cd ~/Documents`.)
 
-## Step 5. Open Sofia in Codex
+## Step 4. Open Sofia in Codex
 
 In Codex open the folder `Documents/sofia` as the project and mark it trusted. Then they type **hi**.
 From here, follow `AGENTS.md` and `.agents/skills/onboard/SKILL.md`: check the computer, read their
@@ -110,7 +96,7 @@ website, ask the questions, and write their brand file.
 
 If Codex asks permission to use the internet to read their website, explain why and let them decide.
 
-## Step 6. Open the dashboard
+## Step 5. Open the dashboard
 
 In the `sofia` folder they double-click **`Start Sofia.cmd`** (Windows) or **`start-sofia.command`** (Mac).
 A black window opens and then the dashboard opens in their browser.
@@ -120,7 +106,7 @@ A black window opens and then the dashboard opens in their browser.
   claim in it is true.
 - The link contains a private key. They should not share it or screenshot the address bar.
 
-## Step 7. Connect Instagram
+## Step 6. Connect Instagram
 
 This is the hardest step. Go screen by screen, and check Meta's current documentation, because menus
 change. The details are in `HANDOVER.md` step 4. The goal is two values:
@@ -133,7 +119,7 @@ Instagram username. Strongly suggest a spare Instagram account for the first try
 
 Voice and YouTube are optional. Skip them for now unless they ask.
 
-## Step 8. First reel
+## Step 7. First reel
 
 1. In Codex they ask: "make me a reel".
 2. They pick one of the ideas.
@@ -153,8 +139,8 @@ Voice and YouTube are optional. Skip them for now unless they ask.
 | What they see | What to do |
 |---|---|
 | "python is not recognized" or "ffmpeg was not found" | Reopen the window; if still failing, repeat step 3 |
-| "Repository not found" | Invitation not accepted, or signed in to the wrong GitHub account |
-| "No brand yet" | Finish step 5 first |
+| "Repository not found" when downloading | Check the address is typed exactly; if it is, ask the person who shared Sofia |
+| "No brand yet" | Finish step 4 first |
 | "Port 8765 is busy" | The dashboard is already open in another window |
 | "Confirm the brand kit first" | Press I confirm on the dashboard; needed again after any brand change |
 | "No such filter: ass" (Mac) | The FFmpeg build lacks caption support; install one that includes libass |
@@ -171,6 +157,9 @@ git pull
 
 Their brand and drafts stay. Keys stay too: they live in a `.sofia` folder in the home directory.
 Never delete the `workspaces` folder; it holds their brand and drafts, and it is not stored on GitHub.
+
+This project is public. They must never upload keys, their brand folder or their videos to it, or paste
+them into a public GitHub issue.
 
 ## Be honest with them
 
