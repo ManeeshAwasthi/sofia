@@ -1,5 +1,8 @@
 # Sofia
 
+**New here?** Give [START_HERE.md](START_HERE.md) to ChatGPT or Codex and say: "Follow this file and set up
+Sofia with me, one step at a time."
+
 Sofia is a reel agent each brand runs on its own computer, with its own AI plan and accounts.
 
 Ideas from what is working → script → video → checks → **you approve** → Instagram Reels and YouTube Shorts.

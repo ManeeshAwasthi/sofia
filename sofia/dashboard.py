@@ -5,6 +5,7 @@ import re
 import secrets
 import threading
 import time
+import webbrowser
 from http.cookies import SimpleCookie
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
@@ -281,8 +282,10 @@ def serve(brand):
             time.sleep(30)
 
     threading.Thread(target=scheduler, daemon=True).start()
-    print(f"Dashboard (keep this link private):\n  http://127.0.0.1:{port}/?key={key}")
+    link = f"http://127.0.0.1:{port}/?key={key}"
+    print(f"Dashboard (keep this link private):\n  {link}")
     print("Leave this window open: approved reels post only while it runs. Ctrl+C stops it.")
+    webbrowser.open(link)  # Opens in the owner's own browser, so nothing needs copying.
     try:
         server.serve_forever()
     except KeyboardInterrupt:
